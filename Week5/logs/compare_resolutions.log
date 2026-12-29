@@ -1,0 +1,10 @@
+
+===== compare_resolutions =====
+time: 2026-12-25T18:17:36.827006+08:00
+command: C:\Users\Administrator\.dsh\dsh-runtimes\dsh-primary-runtime\dependencies\python\python.exe C:\Users\Administrator\Documents\deepseek-harness\default-workspace\Week5\src\compare_resolutions.py --base-dir C:\Users\Administrator\Documents\deepseek-harness\default-workspace\Week5\results\base_0.05 --retest-dir C:\Users\Administrator\Documents\deepseek-harness\default-workspace\Week5\results\retest_0.10 --out-dir C:\Users\Administrator\Documents\deepseek-harness\default-workspace\Week5\results\comparison --figures-dir C:\Users\Administrator\Documents\deepseek-harness\default-workspace\Week5\figures\compare --beam-id 5 --pixels-per-meter 120.0
+returncode: 0  duration: 0.15s
+resolution comparison
+first_round_0.05: res=0.05 grid=75x63 cells=4725 observed=545 path=64 score=0.309971/0.020737
+retest_0.10: res=0.1 grid=38x32 cells=1216 observed=256 path=33 score=0.339698/0.055742
+wrote C:\Users\Administrator\Documents\deepseek-harness\default-workspace\Week5\results\comparison
+wrote C:\Users\Administrator\Documents\deepseek-harness\default-workspace\Week5\figures\compare

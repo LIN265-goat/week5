@@ -1,0 +1,25 @@
+{
+  "real_beams": 10,
+  "real_beams_start_equals_end": 0,
+  "synthetic_same_cell": {
+    "cell": [
+      31,
+      37
+    ],
+    "start_xy_m": [
+      1.27,
+      1.0200000000000002
+    ],
+    "end_xy_m": [
+      1.2799999999999998,
+      1.03
+    ],
+    "path_cells": 1,
+    "n_free": 0,
+    "n_hit": 1,
+    "observed": true,
+    "log_odds": 0.8,
+    "probability": 0.6899744811276125,
+    "note": "独立空栅格上的合成同格射线，只计一次命中，不计空闲证据。"
+  }
+}

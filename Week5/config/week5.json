@@ -1,0 +1,39 @@
+{
+  "input": {
+    "bag": "data/week5_laser.bag",
+    "beams_csv": "data/points_base.csv",
+    "scan_meta": "data/scan_meta.json",
+    "scan_index": 2,
+    "reconstruct_points_from_bag": false,
+    "note": "Week5 主任务使用本人 Week4 的 points_base.csv（已复制到 data/points_base.csv）与 Week4 安装记录。week5_laser.bag 只用于 Week6 交接核查；若把它当作 Week4 表使用，可把 reconstruct_points_from_bag 设为 true。"
+  },
+  "grid": {
+    "resolution_m": 0.05,
+    "margin_m": 0.5,
+    "reference_frame": "base_link"
+  },
+  "update": {
+    "prior": 0.5,
+    "l_occ": 0.8,
+    "l_free": -0.4,
+    "l_min": -4.0,
+    "l_max": 4.0
+  },
+  "task1": {
+    "handcheck_beam_id": 5
+  },
+  "task3": {
+    "scoring_beam_id": 5,
+    "offset_x_m": -0.1,
+    "offset_y_m": -0.1,
+    "repeat_hits": 40,
+    "opposite_free": 60
+  },
+  "retest": {
+    "resolution_m": 0.1
+  },
+  "figures": {
+    "pixels_per_meter": 120.0,
+    "zoom_pixels_per_meter": 200.0
+  }
+}

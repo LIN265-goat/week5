@@ -1,0 +1,12 @@
+
+===== bag_inventory =====
+time: 2026-12-25T18:17:35.322787+08:00
+command: C:\Users\Administrator\.dsh\dsh-runtimes\dsh-primary-runtime\dependencies\python\python.exe C:\Users\Administrator\Documents\deepseek-harness\default-workspace\Week5\src\extract_beam_table.py --inventory-only --scan-index 2 --selection-json C:\Users\Administrator\Documents\deepseek-harness\default-workspace\Week5\results\bag_scan_selection.json --scan-meta-json C:\Users\Administrator\Documents\deepseek-harness\default-workspace\Week5\results\bag_scan_meta.json --inventory-json C:\Users\Administrator\Documents\deepseek-harness\default-workspace\Week5\results\bag_inventory.json
+returncode: 0  duration: 0.39s
+bag messages: {'/odom': 5540, '/scan': 582, '/tf': 7568, '/tf_static': 3}
+selected scan index=2 seq=18933 valid=542/1000
+laser transform: t=(0.190000,0.000000,0.250000) yaw=0.060000000 rad (3.437747 deg)
+inventory-only mode: points CSV was not written
+wrote C:\Users\Administrator\Documents\deepseek-harness\default-workspace\Week5\results\bag_scan_selection.json
+wrote C:\Users\Administrator\Documents\deepseek-harness\default-workspace\Week5\results\bag_scan_meta.json
+wrote C:\Users\Administrator\Documents\deepseek-harness\default-workspace\Week5\results\bag_inventory.json

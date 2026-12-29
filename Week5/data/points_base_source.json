@@ -1,0 +1,41 @@
+{
+  "source": "../Week4/points_base.csv",
+  "source_sha256": "5ab2247e0a75099a83b62697e3d55960a08246bc4318d6035a5be72a5f8b2263",
+  "row_count": 10,
+  "beam_ids": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9
+  ],
+  "frame": "base_link",
+  "installation_record": {
+    "source": "../Week4/config.json",
+    "mount_base_from_laser": {
+      "origin_x_m": 0.25,
+      "origin_y_m": -0.05,
+      "yaw_deg": 10.0
+    },
+    "note": "points_base.csv 已经是车体坐标；Week5 不再重复做外参变换。"
+  },
+  "scan_record": {
+    "source": "../Week4/scan.json",
+    "beams": 10,
+    "angle_min_deg": 0.0,
+    "angle_increment_deg": 10.0,
+    "range_min_m": 0.2,
+    "range_max_m": 6.0,
+    "frame_id": "laser_link"
+  },
+  "week6_bag": {
+    "file": "data/week5_laser.bag",
+    "role": "Week6 交接核查；其外参/坐标系与 Week4 合成表不同，不用于 Week5 主图。"
+  },
+  "note": "Week5 主任务使用本人 Week4 表；bag 只用于 Week6 交接核查。"
+}

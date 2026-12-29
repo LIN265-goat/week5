@@ -1,0 +1,63 @@
+{
+  "reference_frame": "base_link",
+  "resolution_m_per_cell": 0.1,
+  "margin_m": 0.5,
+  "beam_count": 10,
+  "raw_point_bounds_m": {
+    "x_min": -0.062567,
+    "x_max": 2.613539,
+    "y_min": -0.05,
+    "y_max": 2.095156
+  },
+  "expanded_bounds_before_alignment_m": {
+    "x_min": -0.562567,
+    "x_max": 3.113539,
+    "y_min": -0.55,
+    "y_max": 2.595156
+  },
+  "origin_xy_m": [
+    -0.6000000000000001,
+    -0.6000000000000001
+  ],
+  "width_cells": 38,
+  "height_cells": 32,
+  "total_cells": 1216,
+  "x_max_m": 3.2,
+  "y_max_m": 2.6,
+  "axis_mapping": {
+    "x": "col = floor((x-origin_x)/resolution)",
+    "y": "row = floor((y-origin_y)/resolution)",
+    "storage": "array[row, col]; row=y, col=x"
+  },
+  "origin_rule": "origin_x=floor((x_min-margin)/res)*res; origin_y likewise",
+  "size_rule": "width=floor((x_max+margin-origin_x)/res)+1; height likewise",
+  "origin_center_readback": {
+    "row_0_col_0_center_xy_m": [
+      -0.55,
+      -0.55
+    ],
+    "note": "cell index 0 is the lower-left cell; its center is not the origin corner"
+  },
+  "checks": {
+    "all_beam_cells_in_bounds": true,
+    "same_cell_beams": 0,
+    "max_origin_center_error_axis_m": 4.163336342344337e-17,
+    "max_hit_center_error_axis_m": 0.046886000000000205,
+    "half_cell_m": 0.05,
+    "center_error_within_half_cell_per_axis": true,
+    "path_cells_total": 302,
+    "path_cells_min": 19,
+    "path_cells_max": 40
+  },
+  "boundary_tests": {
+    "file": "boundary_tests.csv",
+    "all_pass": true,
+    "wrap_guard": {
+      "col_minus_1_in_bounds": false,
+      "col_width_in_bounds": false,
+      "row_minus_1_in_bounds": false,
+      "row_height_in_bounds": false,
+      "note": "week5_core rejects out-of-bounds indices before array access; NumPy negative-index wrapping cannot occur."
+    }
+  }
+}

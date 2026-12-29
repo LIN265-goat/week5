@@ -1,0 +1,16 @@
+{
+  "scan_index": 2,
+  "seq": 18933,
+  "stamp_sec": 1797390473,
+  "stamp_nsec": 15058642,
+  "frame_id": "laser_frame",
+  "angle_min_rad": -3.1415927410125732,
+  "angle_max_rad": 3.1415927410125732,
+  "angle_increment_rad": 0.006289474666118622,
+  "time_increment_s": 0.00010027219104813412,
+  "scan_time_s": 0.10017191618680954,
+  "range_min_m": 0.0010000000474974513,
+  "range_max_m": 64.0,
+  "beams": 1000,
+  "valid_beams": 542
+}

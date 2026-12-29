@@ -1,0 +1,57 @@
+{
+  "beam_id": 5,
+  "path_cells": 64,
+  "offset_requested_m": [
+    -0.1,
+    -0.1
+  ],
+  "offset_cells_rows_cols": [
+    -2,
+    -2
+  ],
+  "offset_actual_m": [
+    -0.1,
+    -0.1
+  ],
+  "score_definition": "score = p(hit) - mean(p(free)); hit and free cells are the true beam cells translated by an integer cell offset",
+  "unknown_policy": "hit unknown/out-of-bounds -> NaN (invalid); unknown free cells skipped; out-of-bounds free cells skipped and counted",
+  "original": {
+    "offset_rows": 0,
+    "offset_cols": 0,
+    "offset_x_m": 0.0,
+    "offset_y_m": 0.0,
+    "hit_cell_row": 50,
+    "hit_cell_col": 40,
+    "hit_status": "observed",
+    "hit_probability": 0.6899744811276125,
+    "hit_log_odds": 0.8,
+    "free_cells_total": 63,
+    "free_cells_used": 63,
+    "free_cells_unknown": 0,
+    "free_cells_out_of_bounds": 0,
+    "free_mean_probability": 0.380003389740811,
+    "free_mean_log_odds": -0.5333333333333324,
+    "score": 0.3099710913868015,
+    "log_odds_score": 1.3333333333333326
+  },
+  "offset": {
+    "offset_rows": -2,
+    "offset_cols": -2,
+    "offset_x_m": -0.1,
+    "offset_y_m": -0.1,
+    "hit_cell_row": 48,
+    "hit_cell_col": 38,
+    "hit_status": "observed",
+    "hit_probability": 0.401312339887548,
+    "hit_log_odds": -0.4,
+    "free_cells_total": 63,
+    "free_cells_used": 35,
+    "free_cells_unknown": 28,
+    "free_cells_out_of_bounds": 0,
+    "free_mean_probability": 0.38057499690762026,
+    "free_mean_log_odds": -0.5028571428571429,
+    "score": 0.020737342979927742,
+    "log_odds_score": 0.10285714285714287
+  },
+  "self_check_note": "该评分使用同一幅建图观测做自查，不能据此推断独立定位精度。"
+}

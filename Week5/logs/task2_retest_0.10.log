@@ -1,0 +1,12 @@
+
+===== task2_retest_0.10 =====
+time: 2026-12-25T18:17:36.453291+08:00
+command: C:\Users\Administrator\.dsh\dsh-runtimes\dsh-primary-runtime\dependencies\python\python.exe C:\Users\Administrator\Documents\deepseek-harness\default-workspace\Week5\src\run_task2.py --beams C:\Users\Administrator\Documents\deepseek-harness\default-workspace\Week5\data\points_base.csv --task1-dir C:\Users\Administrator\Documents\deepseek-harness\default-workspace\Week5\results\retest_0.10 --out-dir C:\Users\Administrator\Documents\deepseek-harness\default-workspace\Week5\results\retest_0.10 --figures-dir C:\Users\Administrator\Documents\deepseek-harness\default-workspace\Week5\figures\retest --prior 0.5 --l-occ 0.8 --l-free -0.4 --l-min -4.0 --l-max 4.0 --handcheck-beam-id 5 --pixels-per-meter 120.0 --zoom-pixels-per-meter 200.0
+returncode: 0  duration: 0.16s
+beams=10 grid=38x32 cells=1216
+observed=256 unknown=960 visits=302 duplicates=46
+free_only=246 hit_only=10 both=0 neutral=0
+most visited cell=(5, 8) visits=10
+checked beam=5 path=33 hit=(25, 20)
+wrote C:\Users\Administrator\Documents\deepseek-harness\default-workspace\Week5\results\retest_0.10
+wrote figures to C:\Users\Administrator\Documents\deepseek-harness\default-workspace\Week5\figures\retest

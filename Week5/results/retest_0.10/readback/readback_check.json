@@ -1,0 +1,171 @@
+{
+  "process": {
+    "pid": 5492,
+    "python": "3.12.14 (main, Sep  1 2026, 14:17:39) [MSC v.1944 64 bit (AMD64)]",
+    "platform": "Windows-11-10.0.26300-SP0",
+    "script": "C:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\Week5\\src\\readback_task3.py",
+    "cwd": "C:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\Week5",
+    "argv": [
+      "C:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\Week5\\src\\readback_task3.py",
+      "--map-dir",
+      "C:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\Week5\\results\\retest_0.10",
+      "--beams",
+      "C:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\Week5\\data\\points_base.csv",
+      "--out-dir",
+      "C:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\Week5\\results\\retest_0.10\\readback",
+      "--figures-dir",
+      "C:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\Week5\\figures\\retest",
+      "--scoring-beam-id",
+      "5",
+      "--offset-x",
+      "-0.1",
+      "--offset-y",
+      "-0.1",
+      "--pixels-per-meter",
+      "120.0"
+    ],
+    "time": "2026-12-25T18:17:36.795049+08:00"
+  },
+  "files": {
+    "npz": "C:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\Week5\\results\\retest_0.10\\occupancy_grid.npz",
+    "metadata": "C:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\Week5\\results\\retest_0.10\\map_metadata.json",
+    "npz_fields": [
+      "log_odds",
+      "probabilities",
+      "observed",
+      "n_free",
+      "n_hit",
+      "resolution",
+      "origin",
+      "width",
+      "height",
+      "margin_m",
+      "reference_frame",
+      "prior",
+      "l_occ",
+      "l_free",
+      "l_min",
+      "l_max",
+      "p_min",
+      "p_max"
+    ]
+  },
+  "geometry": {
+    "npz_resolution": 0.1,
+    "meta_resolution": 0.1,
+    "npz_origin": [
+      -0.6000000000000001,
+      -0.6000000000000001
+    ],
+    "meta_origin": [
+      -0.6000000000000001,
+      -0.6000000000000001
+    ],
+    "npz_width": 38,
+    "meta_width": 38,
+    "npz_height": 32,
+    "meta_height": 32,
+    "npz_reference_frame": "base_link",
+    "meta_reference_frame": "base_link",
+    "max_abs_geometry_diff": 0.0
+  },
+  "geometry_ok": true,
+  "update_params": {
+    "prior": [
+      0.5,
+      0.5
+    ],
+    "l_occ": [
+      0.8,
+      0.8
+    ],
+    "l_free": [
+      -0.4,
+      -0.4
+    ],
+    "l_min": [
+      -4.0,
+      -4.0
+    ],
+    "l_max": [
+      4.0,
+      4.0
+    ],
+    "max_abs_diff": 0.0
+  },
+  "update_params_ok": true,
+  "array_shapes": {
+    "log_odds": [
+      32,
+      38
+    ],
+    "probabilities": [
+      32,
+      38
+    ],
+    "observed": [
+      32,
+      38
+    ],
+    "n_free": [
+      32,
+      38
+    ],
+    "n_hit": [
+      32,
+      38
+    ]
+  },
+  "arrays_ok": true,
+  "probability_recompute_max_abs_diff": 0.0,
+  "probability_ok": true,
+  "probability_range": {
+    "min": 0.017986209962091566,
+    "max": 0.6899744811276125,
+    "expected_min": 0.01798620996209156,
+    "expected_max": 0.9820137900379085
+  },
+  "probability_range_ok": true,
+  "observed_cells": 256,
+  "unknown_cells": 960,
+  "unknown_cells_prior_log_odds_ok": true,
+  "unknown_cells_zero_evidence_ok": true,
+  "unknown_cells_ok": true,
+  "observed_counts_match_metadata": true,
+  "observed_bbox": {
+    "row_min": 5,
+    "row_max": 26,
+    "col_min": 5,
+    "col_max": 32,
+    "x_min_m": -0.10000000000000009,
+    "x_max_m": 2.7,
+    "y_min_m": -0.10000000000000009,
+    "y_max_m": 2.1
+  },
+  "beam_count_csv": 10,
+  "beam_grid_table": {
+    "rows": 10,
+    "cell_mismatches": 0,
+    "out_of_bounds": 0,
+    "ok": true
+  },
+  "ray_paths": {
+    "paths": 10,
+    "cells": 302,
+    "offsets_ok": true,
+    "cells_in_bounds": true,
+    "endpoint_mismatches": 0,
+    "ok": true
+  },
+  "ray_updates": {
+    "updates": 302,
+    "expected_updates_from_paths": 302,
+    "hit_updates": 10,
+    "free_updates": 292,
+    "p_before_recompute_max_diff": 0.0,
+    "p_after_recompute_max_diff": 0.0,
+    "indices_in_bounds": true
+  },
+  "ray_updates_ok": true,
+  "all_ok": true
+}

@@ -1,0 +1,57 @@
+{
+  "tests": [
+    {
+      "name": "grid_floor_and_half_open_boundary",
+      "pass": true,
+      "detail": {}
+    },
+    {
+      "name": "grid_negative_index_guard",
+      "pass": true,
+      "detail": {}
+    },
+    {
+      "name": "grid_cell_center_error_half_cell",
+      "pass": true,
+      "detail": {}
+    },
+    {
+      "name": "ray_traverse_horizontal_vertical_diagonal",
+      "pass": true,
+      "detail": {}
+    },
+    {
+      "name": "ray_traverse_corner_and_endpoint",
+      "pass": true,
+      "detail": {}
+    },
+    {
+      "name": "ray_traverse_start_equals_end",
+      "pass": true,
+      "detail": {}
+    },
+    {
+      "name": "same_cell_counts_one_hit_only",
+      "pass": true,
+      "detail": {}
+    },
+    {
+      "name": "exact_evidence_cancellation_keeps_observed",
+      "pass": true,
+      "detail": {}
+    },
+    {
+      "name": "probability_saturation_bound",
+      "pass": true,
+      "detail": {}
+    },
+    {
+      "name": "offset_cells_integer",
+      "pass": true,
+      "detail": {}
+    }
+  ],
+  "passed": 10,
+  "total": 10,
+  "all_pass": true
+}

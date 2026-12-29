@@ -1,0 +1,9 @@
+__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+tmp/
+pydeps/
+
+# The original bag stays on the group share; place it at data/week5_laser.bag locally.
+data/*.bag

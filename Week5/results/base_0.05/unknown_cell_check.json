@@ -1,0 +1,27 @@
+{
+  "total_cells": 4725,
+  "observed_cells": 545,
+  "unknown_cells": 4180,
+  "observed_fraction": 0.11534391534391535,
+  "unknown_fraction": 0.8846560846560847,
+  "free_only_cells": 535,
+  "hit_only_cells": 10,
+  "both_evidence_cells": 0,
+  "observed_neutral_cells": 0,
+  "all_unknown_cells_have_prior_log_odds": true,
+  "all_unknown_cells_have_zero_evidence": true,
+  "all_unknown_cells_have_observed_false": true,
+  "unknown_example": {
+    "row": 0,
+    "col": 0,
+    "cell_center_x_m": -0.5750000000000001,
+    "cell_center_y_m": -0.525,
+    "observed": false,
+    "log_odds": 0.0,
+    "probability": 0.5,
+    "n_free": 0,
+    "n_hit": 0
+  },
+  "observed_neutral_example": null,
+  "neutral_note": "如果观测格的概率又回到 0.5，observed=True 仍会保留；边界测试会构造一个精确相抵的格子。"
+}

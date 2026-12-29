@@ -1,0 +1,22 @@
+{
+  "beam_id": 5,
+  "path_cells": 64,
+  "free_steps": 63,
+  "hit_steps": 1,
+  "start_cell": [
+    10,
+    17
+  ],
+  "hit_cell": [
+    50,
+    40
+  ],
+  "last_step_is_hit": true,
+  "hit_appears_once": true,
+  "hit_step": 63,
+  "hit_l_before": 0.0,
+  "hit_l_after": 0.8,
+  "hit_p_before": 0.5,
+  "hit_p_after": 0.689974481128,
+  "checked_updates_csv": "checked_beam_5_updates.csv"
+}

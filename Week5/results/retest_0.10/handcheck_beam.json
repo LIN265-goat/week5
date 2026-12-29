@@ -1,0 +1,48 @@
+{
+  "beam_id": 5,
+  "angle_rad_laser": 0.872664626,
+  "range_m": 2.349733209,
+  "origin_xy_m": [
+    0.25,
+    -0.05
+  ],
+  "hit_xy_m": [
+    1.424866,
+    1.984929
+  ],
+  "origin_row_col": [
+    5,
+    8
+  ],
+  "hit_row_col": [
+    25,
+    20
+  ],
+  "origin_center_xy_m": [
+    0.25,
+    -0.05
+  ],
+  "hit_center_xy_m": [
+    1.45,
+    1.95
+  ],
+  "origin_center_error_x_m": 0.0,
+  "origin_center_error_y_m": 0.0,
+  "origin_center_error_max_axis_m": 0.0,
+  "hit_center_error_x_m": 0.025134,
+  "hit_center_error_y_m": 0.034929,
+  "hit_center_error_max_axis_m": 0.034929,
+  "path_cells": 33,
+  "start_equals_end": false,
+  "negative_coordinate_examples": [
+    {
+      "x_m": -0.313,
+      "y_m": -0.217,
+      "row": 3,
+      "col": 2,
+      "in_bounds": true,
+      "comment": "both base_link coordinates are negative but the map origin is more negative"
+    }
+  ],
+  "formula_zero_based": "col=floor((x-origin_x)/res); row=floor((y-origin_y)/res)"
+}

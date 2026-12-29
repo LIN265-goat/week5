@@ -1,0 +1,53 @@
+{
+  "format": "week5_occupancy_grid_v1",
+  "reference_frame": "base_link",
+  "resolution": 0.05,
+  "origin": [
+    -0.6000000000000001,
+    -0.55
+  ],
+  "width": 75,
+  "height": 63,
+  "margin_m": 0.5,
+  "x_max": 3.15,
+  "y_max": 2.6000000000000005,
+  "indexing": {
+    "x": "column = floor((x-origin_x)/resolution)",
+    "y": "row = floor((y-origin_y)/resolution)",
+    "storage": "array[row, col]; row=y, col=x"
+  },
+  "update_params": {
+    "prior": 0.5,
+    "l_occ": 0.8,
+    "l_free": -0.4,
+    "l_min": -4.0,
+    "l_max": 4.0,
+    "prior_log_odds": 0.0,
+    "p_min": 0.01798620996209156,
+    "p_max": 0.9820137900379085,
+    "occ_probability": 0.6899744811276125,
+    "free_probability": 0.401312339887548,
+    "probability_formula": "p = 1/(1+exp(-log_odds))",
+    "update": "log_odds := clip(log_odds + delta, l_min, l_max)",
+    "initialization": "log_odds = prior_log_odds; observed = false"
+  },
+  "arrays": {
+    "log_odds": "float64 clipped log-odds evidence",
+    "probabilities": "float64 p=1/(1+exp(-log_odds))",
+    "observed": "bool observation mask",
+    "n_free": "int32 free-evidence update count",
+    "n_hit": "int32 hit-evidence update count"
+  },
+  "grid_cells": 4725,
+  "observed_cells": 545,
+  "unknown_cells": 4180,
+  "npz": "occupancy_grid.npz",
+  "beam_count": 10,
+  "source_beams_csv": "C:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\Week5\\data\\points_base.csv",
+  "ray_paths": "ray_paths.npz",
+  "ray_updates": "ray_updates.npz",
+  "total_ray_cell_visits": 586,
+  "duplicate_visits": 41,
+  "beam_summary": "beam_summary.csv",
+  "checked_beam_id": 5
+}

@@ -1,0 +1,16 @@
+
+===== selftest =====
+time: 2026-12-25T18:17:35.227354+08:00
+command: C:\Users\Administrator\.dsh\dsh-runtimes\dsh-primary-runtime\dependencies\python\python.exe C:\Users\Administrator\Documents\deepseek-harness\default-workspace\Week5\src\selftest.py
+returncode: 0  duration: 0.10s
+selftest: 10/10 passed
+  [PASS] grid_floor_and_half_open_boundary
+  [PASS] grid_negative_index_guard
+  [PASS] grid_cell_center_error_half_cell
+  [PASS] ray_traverse_horizontal_vertical_diagonal
+  [PASS] ray_traverse_corner_and_endpoint
+  [PASS] ray_traverse_start_equals_end
+  [PASS] same_cell_counts_one_hit_only
+  [PASS] exact_evidence_cancellation_keeps_observed
+  [PASS] probability_saturation_bound
+  [PASS] offset_cells_integer

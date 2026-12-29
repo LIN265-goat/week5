@@ -1,0 +1,14 @@
+
+===== readback_retest_0.10 =====
+time: 2026-12-25T18:17:36.610220+08:00
+command: C:\Users\Administrator\.dsh\dsh-runtimes\dsh-primary-runtime\dependencies\python\python.exe C:\Users\Administrator\Documents\deepseek-harness\default-workspace\Week5\src\readback_task3.py --map-dir C:\Users\Administrator\Documents\deepseek-harness\default-workspace\Week5\results\retest_0.10 --beams C:\Users\Administrator\Documents\deepseek-harness\default-workspace\Week5\data\points_base.csv --out-dir C:\Users\Administrator\Documents\deepseek-harness\default-workspace\Week5\results\retest_0.10\readback --figures-dir C:\Users\Administrator\Documents\deepseek-harness\default-workspace\Week5\figures\retest --scoring-beam-id 5 --offset-x -0.1 --offset-y -0.1 --pixels-per-meter 120.0
+returncode: 0  duration: 0.22s
+readback process pid=5492
+geometry_ok=True params_ok=True arrays_ok=True
+probability_ok=True range_ok=True unknown_ok=True
+beam_table_ok=True ray_paths_ok=True ray_updates_ok=True
+observed=256 unknown=960
+original score=0.339698 hit=0.689974 free_mean=0.350277
+offset   score=0.055742 hit=0.401312 free_mean=0.345570
+readback all_ok=True can_update_roundtrip=True
+wrote C:\Users\Administrator\Documents\deepseek-harness\default-workspace\Week5\results\retest_0.10\readback

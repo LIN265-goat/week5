@@ -1,0 +1,13 @@
+case,x_m,y_m,row,col,in_bounds,expected_row,expected_col,expected_in_bounds,pass
+lower_left_corner,-0.600000000000,-0.600000000000,0,0,True,0,0,True,True
+negative_base_link_interior,-0.313000000000,-0.217000000000,3,2,True,3,2,True,True
+below_origin_x,-0.600000001000,0.400000000000,10,-1,False,10,-1,False,True
+below_origin_y,0.400000000000,-0.600000001000,-1,10,False,-1,10,False,True
+below_origin_xy,-0.600000001000,-0.600000001000,-1,-1,False,-1,-1,False,True
+upper_right_inside,3.199999999000,2.599999999000,31,37,True,31,37,True,True
+upper_right_boundary,3.200000000000,2.600000000000,32,38,False,32,38,False,True
+upper_right_outside,3.200000001000,2.600000001000,32,38,False,32,38,False,True
+beyond_right,3.200000000000,0.400000000000,10,38,False,10,38,False,True
+beyond_top,0.400000000000,2.600000000000,32,10,False,32,10,False,True
+far_negative,-10.612300000000,-10.617100000000,-101,-101,False,-101,-101,False,True
+negative_one_index_guard,-0.600000001000,0.400000000000,10,-1,False,10,-1,False,True

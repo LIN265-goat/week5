@@ -1,0 +1,12 @@
+
+===== task1_retest_0.10 =====
+time: 2026-12-25T18:17:36.351622+08:00
+command: C:\Users\Administrator\.dsh\dsh-runtimes\dsh-primary-runtime\dependencies\python\python.exe C:\Users\Administrator\Documents\deepseek-harness\default-workspace\Week5\src\run_task1.py --beams C:\Users\Administrator\Documents\deepseek-harness\default-workspace\Week5\data\points_base.csv --out-dir C:\Users\Administrator\Documents\deepseek-harness\default-workspace\Week5\results\retest_0.10 --resolution 0.1 --margin 0.5 --reference-frame base_link --handcheck-beam-id 5 --scan-meta C:\Users\Administrator\Documents\deepseek-harness\default-workspace\Week5\data\scan_meta.json
+returncode: 0  duration: 0.10s
+resolution=0.1 m/cell margin=0.5 m
+origin=(-0.600000,-0.600000) width=38 height=32
+grid cells=1216 beams=10
+max per-axis origin/hit center error=0.000000/0.046886 m (half cell=0.050000)
+boundary tests all pass: True
+handcheck beam=5 cells=33
+wrote C:\Users\Administrator\Documents\deepseek-harness\default-workspace\Week5\results\retest_0.10

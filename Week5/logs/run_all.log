@@ -1,0 +1,127 @@
+Week5 run_all started 2026-12-25T18:17:35.227354+08:00 pid=3152
+
+===== selftest =====
+time: 2026-12-25T18:17:35.227354+08:00
+command: C:\Users\Administrator\.dsh\dsh-runtimes\dsh-primary-runtime\dependencies\python\python.exe C:\Users\Administrator\Documents\deepseek-harness\default-workspace\Week5\src\selftest.py
+returncode: 0  duration: 0.10s
+selftest: 10/10 passed
+  [PASS] grid_floor_and_half_open_boundary
+  [PASS] grid_negative_index_guard
+  [PASS] grid_cell_center_error_half_cell
+  [PASS] ray_traverse_horizontal_vertical_diagonal
+  [PASS] ray_traverse_corner_and_endpoint
+  [PASS] ray_traverse_start_equals_end
+  [PASS] same_cell_counts_one_hit_only
+  [PASS] exact_evidence_cancellation_keeps_observed
+  [PASS] probability_saturation_bound
+  [PASS] offset_cells_integer
+
+===== bag_inventory =====
+time: 2026-12-25T18:17:35.322787+08:00
+command: C:\Users\Administrator\.dsh\dsh-runtimes\dsh-primary-runtime\dependencies\python\python.exe C:\Users\Administrator\Documents\deepseek-harness\default-workspace\Week5\src\extract_beam_table.py --inventory-only --scan-index 2 --selection-json C:\Users\Administrator\Documents\deepseek-harness\default-workspace\Week5\results\bag_scan_selection.json --scan-meta-json C:\Users\Administrator\Documents\deepseek-harness\default-workspace\Week5\results\bag_scan_meta.json --inventory-json C:\Users\Administrator\Documents\deepseek-harness\default-workspace\Week5\results\bag_inventory.json
+returncode: 0  duration: 0.39s
+bag messages: {'/odom': 5540, '/scan': 582, '/tf': 7568, '/tf_static': 3}
+selected scan index=2 seq=18933 valid=542/1000
+laser transform: t=(0.190000,0.000000,0.250000) yaw=0.060000000 rad (3.437747 deg)
+inventory-only mode: points CSV was not written
+wrote C:\Users\Administrator\Documents\deepseek-harness\default-workspace\Week5\results\bag_scan_selection.json
+wrote C:\Users\Administrator\Documents\deepseek-harness\default-workspace\Week5\results\bag_scan_meta.json
+wrote C:\Users\Administrator\Documents\deepseek-harness\default-workspace\Week5\results\bag_inventory.json
+
+===== task1_base_0.05 =====
+time: 2026-12-25T18:17:35.713144+08:00
+command: C:\Users\Administrator\.dsh\dsh-runtimes\dsh-primary-runtime\dependencies\python\python.exe C:\Users\Administrator\Documents\deepseek-harness\default-workspace\Week5\src\run_task1.py --beams C:\Users\Administrator\Documents\deepseek-harness\default-workspace\Week5\data\points_base.csv --out-dir C:\Users\Administrator\Documents\deepseek-harness\default-workspace\Week5\results\base_0.05 --resolution 0.05 --margin 0.5 --reference-frame base_link --handcheck-beam-id 5 --scan-meta C:\Users\Administrator\Documents\deepseek-harness\default-workspace\Week5\data\scan_meta.json
+returncode: 0  duration: 0.10s
+resolution=0.05 m/cell margin=0.5 m
+origin=(-0.600000,-0.550000) width=75 height=63
+grid cells=4725 beams=10
+max per-axis origin/hit center error=0.025000/0.025000 m (half cell=0.025000)
+boundary tests all pass: True
+handcheck beam=5 cells=64
+wrote C:\Users\Administrator\Documents\deepseek-harness\default-workspace\Week5\results\base_0.05
+
+===== task2_base_0.05 =====
+time: 2026-12-25T18:17:35.816008+08:00
+command: C:\Users\Administrator\.dsh\dsh-runtimes\dsh-primary-runtime\dependencies\python\python.exe C:\Users\Administrator\Documents\deepseek-harness\default-workspace\Week5\src\run_task2.py --beams C:\Users\Administrator\Documents\deepseek-harness\default-workspace\Week5\data\points_base.csv --task1-dir C:\Users\Administrator\Documents\deepseek-harness\default-workspace\Week5\results\base_0.05 --out-dir C:\Users\Administrator\Documents\deepseek-harness\default-workspace\Week5\results\base_0.05 --figures-dir C:\Users\Administrator\Documents\deepseek-harness\default-workspace\Week5\figures\base --prior 0.5 --l-occ 0.8 --l-free -0.4 --l-min -4.0 --l-max 4.0 --handcheck-beam-id 5 --pixels-per-meter 120.0 --zoom-pixels-per-meter 200.0
+returncode: 0  duration: 0.16s
+beams=10 grid=75x63 cells=4725
+observed=545 unknown=4180 visits=586 duplicates=41
+free_only=535 hit_only=10 both=0 neutral=0
+most visited cell=(10, 17) visits=10
+checked beam=5 path=64 hit=(50, 40)
+wrote C:\Users\Administrator\Documents\deepseek-harness\default-workspace\Week5\results\base_0.05
+wrote figures to C:\Users\Administrator\Documents\deepseek-harness\default-workspace\Week5\figures\base
+
+===== readback_base_0.05 =====
+time: 2026-12-25T18:17:35.976627+08:00
+command: C:\Users\Administrator\.dsh\dsh-runtimes\dsh-primary-runtime\dependencies\python\python.exe C:\Users\Administrator\Documents\deepseek-harness\default-workspace\Week5\src\readback_task3.py --map-dir C:\Users\Administrator\Documents\deepseek-harness\default-workspace\Week5\results\base_0.05 --beams C:\Users\Administrator\Documents\deepseek-harness\default-workspace\Week5\data\points_base.csv --out-dir C:\Users\Administrator\Documents\deepseek-harness\default-workspace\Week5\results\base_0.05\readback --figures-dir C:\Users\Administrator\Documents\deepseek-harness\default-workspace\Week5\figures\base --scoring-beam-id 5 --offset-x -0.1 --offset-y -0.1 --pixels-per-meter 120.0
+returncode: 0  duration: 0.22s
+readback process pid=7472
+geometry_ok=True params_ok=True arrays_ok=True
+probability_ok=True range_ok=True unknown_ok=True
+beam_table_ok=True ray_paths_ok=True ray_updates_ok=True
+observed=545 unknown=4180
+original score=0.309971 hit=0.689974 free_mean=0.380003
+offset   score=0.020737 hit=0.401312 free_mean=0.380575
+readback all_ok=True can_update_roundtrip=True
+wrote C:\Users\Administrator\Documents\deepseek-harness\default-workspace\Week5\results\base_0.05\readback
+
+===== algorithm_boundary =====
+time: 2026-12-25T18:17:36.198372+08:00
+command: C:\Users\Administrator\.dsh\dsh-runtimes\dsh-primary-runtime\dependencies\python\python.exe C:\Users\Administrator\Documents\deepseek-harness\default-workspace\Week5\src\run_boundary_tests.py --map-dir C:\Users\Administrator\Documents\deepseek-harness\default-workspace\Week5\results\base_0.05 --out-dir C:\Users\Administrator\Documents\deepseek-harness\default-workspace\Week5\results\algorithm_boundary --figures-dir C:\Users\Administrator\Documents\deepseek-harness\default-workspace\Week5\figures\boundary --repeat-hits 40 --opposite-free 60
+returncode: 0  duration: 0.15s
+boundary cell=(0, 0) initial observed=False
+after 40 hits: p=0.982014 l=4.000000 observed=True
+first hit saturation step=5; first free saturation step=60
+after 60 free updates: p=0.017986 l=-4.000000 observed=True
+natural neutral cell=None
+synthetic neutral cell={'cell': {'row': 0, 'col': 1}, 'row': 0, 'col': 1, 'cell_center_x_m': -0.5250000000000001, 'cell_center_y_m': -0.525, 'observed': True, 'log_odds': 0.0, 'probability': 0.5, 'n_free': 2, 'n_hit': 1, 'operations': ['hit', 'free', 'free'], 'note': '独立副本上的精确相抵：+0.8 -0.4 -0.4 = 0；observed 仍为 True。'}
+wrote C:\Users\Administrator\Documents\deepseek-harness\default-workspace\Week5\results\algorithm_boundary
+
+===== task1_retest_0.10 =====
+time: 2026-12-25T18:17:36.351622+08:00
+command: C:\Users\Administrator\.dsh\dsh-runtimes\dsh-primary-runtime\dependencies\python\python.exe C:\Users\Administrator\Documents\deepseek-harness\default-workspace\Week5\src\run_task1.py --beams C:\Users\Administrator\Documents\deepseek-harness\default-workspace\Week5\data\points_base.csv --out-dir C:\Users\Administrator\Documents\deepseek-harness\default-workspace\Week5\results\retest_0.10 --resolution 0.1 --margin 0.5 --reference-frame base_link --handcheck-beam-id 5 --scan-meta C:\Users\Administrator\Documents\deepseek-harness\default-workspace\Week5\data\scan_meta.json
+returncode: 0  duration: 0.10s
+resolution=0.1 m/cell margin=0.5 m
+origin=(-0.600000,-0.600000) width=38 height=32
+grid cells=1216 beams=10
+max per-axis origin/hit center error=0.000000/0.046886 m (half cell=0.050000)
+boundary tests all pass: True
+handcheck beam=5 cells=33
+wrote C:\Users\Administrator\Documents\deepseek-harness\default-workspace\Week5\results\retest_0.10
+
+===== task2_retest_0.10 =====
+time: 2026-12-25T18:17:36.453291+08:00
+command: C:\Users\Administrator\.dsh\dsh-runtimes\dsh-primary-runtime\dependencies\python\python.exe C:\Users\Administrator\Documents\deepseek-harness\default-workspace\Week5\src\run_task2.py --beams C:\Users\Administrator\Documents\deepseek-harness\default-workspace\Week5\data\points_base.csv --task1-dir C:\Users\Administrator\Documents\deepseek-harness\default-workspace\Week5\results\retest_0.10 --out-dir C:\Users\Administrator\Documents\deepseek-harness\default-workspace\Week5\results\retest_0.10 --figures-dir C:\Users\Administrator\Documents\deepseek-harness\default-workspace\Week5\figures\retest --prior 0.5 --l-occ 0.8 --l-free -0.4 --l-min -4.0 --l-max 4.0 --handcheck-beam-id 5 --pixels-per-meter 120.0 --zoom-pixels-per-meter 200.0
+returncode: 0  duration: 0.16s
+beams=10 grid=38x32 cells=1216
+observed=256 unknown=960 visits=302 duplicates=46
+free_only=246 hit_only=10 both=0 neutral=0
+most visited cell=(5, 8) visits=10
+checked beam=5 path=33 hit=(25, 20)
+wrote C:\Users\Administrator\Documents\deepseek-harness\default-workspace\Week5\results\retest_0.10
+wrote figures to C:\Users\Administrator\Documents\deepseek-harness\default-workspace\Week5\figures\retest
+
+===== readback_retest_0.10 =====
+time: 2026-12-25T18:17:36.610220+08:00
+command: C:\Users\Administrator\.dsh\dsh-runtimes\dsh-primary-runtime\dependencies\python\python.exe C:\Users\Administrator\Documents\deepseek-harness\default-workspace\Week5\src\readback_task3.py --map-dir C:\Users\Administrator\Documents\deepseek-harness\default-workspace\Week5\results\retest_0.10 --beams C:\Users\Administrator\Documents\deepseek-harness\default-workspace\Week5\data\points_base.csv --out-dir C:\Users\Administrator\Documents\deepseek-harness\default-workspace\Week5\results\retest_0.10\readback --figures-dir C:\Users\Administrator\Documents\deepseek-harness\default-workspace\Week5\figures\retest --scoring-beam-id 5 --offset-x -0.1 --offset-y -0.1 --pixels-per-meter 120.0
+returncode: 0  duration: 0.22s
+readback process pid=5492
+geometry_ok=True params_ok=True arrays_ok=True
+probability_ok=True range_ok=True unknown_ok=True
+beam_table_ok=True ray_paths_ok=True ray_updates_ok=True
+observed=256 unknown=960
+original score=0.339698 hit=0.689974 free_mean=0.350277
+offset   score=0.055742 hit=0.401312 free_mean=0.345570
+readback all_ok=True can_update_roundtrip=True
+wrote C:\Users\Administrator\Documents\deepseek-harness\default-workspace\Week5\results\retest_0.10\readback
+
+===== compare_resolutions =====
+time: 2026-12-25T18:17:36.827006+08:00
+command: C:\Users\Administrator\.dsh\dsh-runtimes\dsh-primary-runtime\dependencies\python\python.exe C:\Users\Administrator\Documents\deepseek-harness\default-workspace\Week5\src\compare_resolutions.py --base-dir C:\Users\Administrator\Documents\deepseek-harness\default-workspace\Week5\results\base_0.05 --retest-dir C:\Users\Administrator\Documents\deepseek-harness\default-workspace\Week5\results\retest_0.10 --out-dir C:\Users\Administrator\Documents\deepseek-harness\default-workspace\Week5\results\comparison --figures-dir C:\Users\Administrator\Documents\deepseek-harness\default-workspace\Week5\figures\compare --beam-id 5 --pixels-per-meter 120.0
+returncode: 0  duration: 0.15s
+resolution comparison
+first_round_0.05: res=0.05 grid=75x63 cells=4725 observed=545 path=64 score=0.309971/0.020737
+retest_0.10: res=0.1 grid=38x32 cells=1216 observed=256 path=33 score=0.339698/0.055742
+wrote C:\Users\Administrator\Documents\deepseek-harness\default-workspace\Week5\results\comparison
+wrote C:\Users\Administrator\Documents\deepseek-harness\default-workspace\Week5\figures\compare

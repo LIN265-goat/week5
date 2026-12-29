@@ -1,0 +1,29 @@
+{
+  "note": "在内存副本上继续更新，并另存/重读；不覆盖提交的 occupancy_grid.npz。",
+  "updates": [
+    {
+      "cell": [
+        0,
+        0
+      ],
+      "kind": "free",
+      "before": {
+        "observed": false,
+        "n_free": 0,
+        "n_hit": 0,
+        "log_odds": 0.0,
+        "probability": 0.5
+      },
+      "after": {
+        "observed": true,
+        "n_free": 1,
+        "n_hit": 0,
+        "log_odds": -0.4,
+        "probability": 0.401312339887548
+      }
+    }
+  ],
+  "roundtrip_save_reload_ok": true,
+  "continued_update_grid": "C:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\Week5\\results\\retest_0.10\\readback\\continued_update_grid.npz",
+  "continued_update_metadata": "C:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\Week5\\results\\retest_0.10\\readback\\continued_update_metadata.json"
+}

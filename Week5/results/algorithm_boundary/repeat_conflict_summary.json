@@ -1,0 +1,60 @@
+{
+  "label": "algorithm_boundary",
+  "purpose": "同一格重复命中后再加入相反证据，观察概率累积、饱和与观测标记",
+  "map_dir": "C:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\Week5\\results\\base_0.05",
+  "cell": {
+    "row": 0,
+    "col": 0
+  },
+  "independent_copy": true,
+  "written_back_to_main_map": false,
+  "initial_state": {
+    "observed": false,
+    "log_odds": 0.0,
+    "probability": 0.5,
+    "n_free": 0,
+    "n_hit": 0
+  },
+  "update_params": {
+    "prior": 0.5,
+    "l_occ": 0.8,
+    "l_free": -0.4,
+    "l_min": -4.0,
+    "l_max": 4.0,
+    "prior_log_odds": 0.0,
+    "p_min": 0.01798620996209156,
+    "p_max": 0.9820137900379085,
+    "occ_probability": 0.6899744811276125,
+    "free_probability": 0.401312339887548,
+    "probability_formula": "p = 1/(1+exp(-log_odds))",
+    "update": "log_odds := clip(log_odds + delta, l_min, l_max)",
+    "initialization": "log_odds = prior_log_odds; observed = false"
+  },
+  "operations": {
+    "repeat_hits": 40,
+    "opposite_free": 60
+  },
+  "after_repeated_hits": {
+    "log_odds": 4.0,
+    "probability": 0.9820137900379085,
+    "observed": true,
+    "n_hit": 40,
+    "n_free": 0
+  },
+  "after_opposite_free": {
+    "log_odds": -4.0,
+    "probability": 0.01798620996209156,
+    "observed": true,
+    "n_hit": 40,
+    "n_free": 60
+  },
+  "saturation": {
+    "p_max": 0.9820137900379085,
+    "p_min": 0.01798620996209156,
+    "first_hit_saturation_step": 5,
+    "first_free_saturation_step": 60,
+    "hit_saturated": true,
+    "free_saturated": true
+  },
+  "note": "本测试只使用独立副本；主图 occupancy_grid.npz 没有被改写。"
+}
